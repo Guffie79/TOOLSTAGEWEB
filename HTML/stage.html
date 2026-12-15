@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RALLY STAGE - Stage</title>
+    <link rel="stylesheet" type="text/css" href="../CSS/style.css" />
+  </head>
+  <body>
+    <!-- Nom du site-->
+    <h1 class="Titre">RALLY <span class="red">STAGE</span></h1>
+    <a class="a_intro a_accueil" href="index.html">ACCUEIL</a> <a class="a_intro a_stage" href="stage.html">STAGE</a>
+    <br/>
+    <br/>
+
+    <h1>Stage <span class="red">Assetto Corsa Rally</span></h1>
+    <p class="sous_titre">Les spéciales sont ajoutées au fur et à mesure.</p>
+
+    <!--
+    ======================================================
+     COMMENT AJOUTER UNE SPECIALE ?
+     1. Copie un bloc <a class="carte"> ... </a> complet
+     2. Colle-le JUSTE EN DESSOUS de la ligne "NOUVELLES SPECIALES ICI"
+        (la plus récente se place en haut à gauche, les autres se décalent toutes seules)
+     3. Change : href, src de l'image, alt, titre, texte, nom du moddeur
+     4. Copie special_modele.html, renomme-le, et mets le même nom dans le href
+    ======================================================
+    -->
+    <div class="grille_speciales">
+      <!-- ===== NOUVELLES SPECIALES ICI ===== -->
+
+      <!-- Spéciale : Lousà -->
+      <a class="carte" href="special_lousa.html">
+        <img class="img_carte" src="../media/image/Speciales/lousa.jpg" alt="Lousà" />
+        <h2 class="titre_carte">Lousà</h2>
+        <p class="texte_carte">Une spéciale située au Portugal faite par <b>HattoriF</b></p>
+      </a>
+
+      <!-- Spéciale : Belgique -->
+      <a class="carte" href="special_belgique.html">
+        <img class="img_carte" src="../media/image/Speciales/belgique.jpg" alt="Spéciale Belgique" />
+        <h2 class="titre_carte">Spéciale Belgique</h2>
+        <p class="texte_carte">Deux spéciales de Belgique : Kemmelberg et Dikkebus</p>
+      </a>
+
+      <!-- Spéciale : Le Bois du Mont -->
+      <a class="carte" href="special_bois_du_mont.html">
+        <img class="img_carte" src="../media/image/Speciales/bois_du_mont.jpg" alt="Le Bois du Mont" />
+        <h2 class="titre_carte">Le Bois du Mont</h2>
+        <p class="texte_carte">Spéciale en asphalte de <b>Oxmod Modding</b></p>
+      </a>
+
+    </div>
+  </body>
+</html>

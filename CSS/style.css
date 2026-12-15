@@ -1,0 +1,331 @@
+
+body{
+    background-color: rgb(23, 23, 23);
+    width: 70%;
+    margin: auto;
+    border-left: 1px solid rgb(25, 25, 25);
+    border-right: 1px solid rgb(25, 25, 25);
+}
+
+
+h1{
+    color: white;
+    font-family: Arial;
+}
+
+h2{
+    color: white;
+    margin-left: 0.5%;
+    font-family: Arial;
+    font-weight: bold;
+}
+
+
+p{
+    color: white;
+    margin-left: 1%;
+    font-family: helvetica;
+
+}
+
+nav{
+ border: 4px double rgb(255, 255, 255);
+
+}
+ol{ 
+    list-style-type: upper-roman;
+    color: white; 
+}  /* I, II, III... */
+a{ text-decoration: none;
+    color:rgb(255, 0, 0) }
+a:hover{ color: rgb(255, 255, 255); }
+
+
+/*Class*/
+.red{
+    color: red;
+}
+
+.Titre{
+    color: white;
+    font-size: 200%;
+    font-weight:bold;
+    font-family: Impact, Arial;
+}
+
+.p_intro{
+    margin: auto;
+
+}
+
+.img_intro{
+    width: 100%;
+}
+
+.h1_nav {
+    background-color: rgb(23, 23, 23); 
+    width: fit-content;                
+    padding: 0 10px;                  
+    margin-top: -25px;                 
+    margin-left: 20px;                 
+    margin-bottom: 10px;
+}
+
+.Titre_voitures{
+    float: right;
+    margin-right: 10%;
+    font-family: Arial;
+    font-weight: bold;
+    font-size: 200%;
+}
+
+.h1_voitures{
+    float: right;
+    margin-bottom: 15px;
+    margin-top: 0; 
+}
+
+.div_image {
+    clear: both;
+}
+
+/*Class des a*/
+.a_intro{
+ font-weight: bold;
+ color: rgb(227, 227, 227);
+ margin-left: 2%;
+ font-family: Arial;
+
+}
+.a_intro:hover{ 
+    color: rgb(255, 0, 0); 
+
+}
+
+.a_accueil:hover{
+    font-size: 102%;
+
+}
+
+.a_voitures:hover{
+    font-size: 102%;
+
+}
+
+.a_speciales:hover{
+    font-size: 102%;
+
+}
+
+.a_pilotes:hover{
+    font-size: 102%;
+
+}
+
+.p_bold{
+    font-weight: bold;
+    font-size: 105%;
+}
+
+
+/* =====================================================
+   AJOUTS RALLY STAGE
+   ===================================================== */
+
+/* ---------- ACCUEIL : posts façon YouTube ---------- */
+.fil_posts{
+    max-width: 640px;
+    margin: auto;
+}
+
+.post{
+    border: 1px solid rgb(60, 60, 60);
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: rgb(30, 30, 30);
+}
+
+.post_entete{
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.post_avatar{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: red;
+    color: white;
+    font-family: Arial;
+    font-weight: bold;
+    text-align: center;
+    line-height: 40px;
+    margin-right: 10px;
+}
+
+.post_nom{
+    color: white;
+    font-family: Arial;
+    font-weight: bold;
+    margin: 0;
+}
+
+.post_date{
+    color: rgb(170, 170, 170);
+    font-family: Arial;
+    font-size: 85%;
+    margin: 0;
+}
+
+.post_texte{
+    color: white;
+    font-family: helvetica;
+    white-space: pre-line;
+    margin: 10px 0;
+    margin-left: 0;
+}
+
+.post_image{
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+.post_pied{
+    color: rgb(170, 170, 170);
+    font-family: Arial;
+    font-size: 90%;
+    margin: 10px 0 0 0;
+}
+
+.msg_posts{
+    text-align: center;
+    color: rgb(200, 200, 200);
+}
+
+/* ---------- STAGE : grille de 3 spéciales ---------- */
+.grille_speciales{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);   /* 3 par ligne */
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.carte{
+    display: block;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgb(60, 60, 60);
+}
+
+.carte:hover{
+    color: white;
+}
+
+.carte:hover .img_carte{
+    transform: scale(1.02);
+}
+
+.img_carte{
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    transition: transform 0.2s;
+}
+
+.titre_carte{
+    color: white;
+    font-family: Arial;
+    font-size: 130%;
+    margin: 15px 0 5px 0;
+}
+
+.texte_carte{
+    margin-left: 0;
+    font-family: Arial;
+}
+
+.sous_titre{
+    color: white;
+    font-family: Arial;
+    margin-left: 0.5%;
+    margin-top: -10px;
+}
+
+/* ---------- PAGE D'UNE SPECIALE ---------- */
+.haut_special{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.haut_special_texte{
+    flex: 1;
+}
+
+.haut_special_image{
+    flex: 1;
+}
+
+.img_special{
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+.titre_special{
+    font-size: 250%;
+    margin-bottom: 10px;
+}
+
+.texte_special{
+    margin-left: 0;
+    font-size: 120%;
+    font-family: Arial;
+}
+
+.bouton_installer{
+    display: inline-block;
+    background-color: red;
+    color: white;
+    font-family: Arial;
+    font-weight: bold;
+    padding: 14px 35px;
+    border-radius: 30px;
+    margin-top: 15px;
+}
+
+.bouton_installer:hover{
+    background-color: rgb(200, 0, 0);
+    color: white;
+}
+
+.video{
+    margin: 40px auto;
+    max-width: 800px;
+}
+
+.video iframe{
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 10px;
+}
+
+.retour{
+    margin-left: 1%;
+}
+
+/* ---------- Téléphone ---------- */
+@media (max-width: 900px){
+    body{ width: 92%; }
+    .grille_speciales{ grid-template-columns: repeat(2, 1fr); }
+    .haut_special{ flex-direction: column; }
+}
+@media (max-width: 550px){
+    .grille_speciales{ grid-template-columns: 1fr; }
+}
