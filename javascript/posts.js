@@ -2,7 +2,7 @@
 var POSTS = [
   {
     "id": "Ugkxt8rKC1UMtGE3xkI0BtRicpFR0hb48FAG",
-    "date": "il y a 10 heures",
+    "date": "il y a 17 heures",
     "texte": "J'ai vite fait vu cet outil Redlinemod, permettant de faire des maps pour Assetto Corsa Rally (sans Blender), il y a une version gratuite mais je n'ai pas vu entièrement ce qu'elle propose :\n\nVideo du moddeur: https://youtu.be/G-ZMmfMcYuo?is=pbFk0...\n\nRedlinemod: https://redlinemod.com/#pricing",
     "image": "https://yt3.ggpht.com/i3ATXJk5QkQnlV1m8Ryeg1X8CSiLTFeR4FFKnwSWibBAeYwclvoiANyvL455zdEnvli-03NwTAG197s=s900-c-fcrop64=1,38000000c7ffffff-nd-v1-rwa",
     "likes": "1",
@@ -58,7 +58,7 @@ var POSTS = [
   },
   {
     "id": "UgkxGueOFTg1nmr2IXfRKFP2nbfNDsAbURTy",
-    "date": "il y a 4 jours",
+    "date": "il y a 5 jours",
     "texte": "Nouvelle mise à jour RBR demain (Dimanche 12 décembre 2026): \n\n\"rbr.rallysimfans.hu Avez-vous entendu la nouvelle ? Une mise à jour majeure de RSF arrive ce dimanche ! L'installation et la mise à jour seront entièrement repensées : notre nouveau lanceur RSF gérera les téléchargements torrent, l'installation et les mises à jour automatiquement. Plus besoin de client torrent externe ni de télécharger un nouvel installateur à chaque fois. \"\n\nJe ferai une vidéo dessus!",
     "image": "https://yt3.ggpht.com/2RGIVmREH3tQYAF11HsUPb_YcFefXa9DebrUtYflt-rVqe_XK47fSdabCMylPknS5Kuh1delQqvgQw=s886-c-fcrop64=1,313e0000cec1ffff-rw-nd-v1",
     "likes": "4",
