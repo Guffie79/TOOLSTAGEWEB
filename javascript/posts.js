@@ -5,7 +5,7 @@ var POSTS = [
     "date": "il y a 1 jour",
     "texte": "J'ai vite fait vu cet outil Redlinemod, permettant de faire des maps pour Assetto Corsa Rally (sans Blender), il y a une version gratuite mais je n'ai pas vu entièrement ce qu'elle propose :\n\nVideo du moddeur: https://youtu.be/G-ZMmfMcYuo?is=pbFk0...\n\nRedlinemod: https://redlinemod.com/#pricing",
     "image": "https://yt3.ggpht.com/i3ATXJk5QkQnlV1m8Ryeg1X8CSiLTFeR4FFKnwSWibBAeYwclvoiANyvL455zdEnvli-03NwTAG197s=s900-c-fcrop64=1,38000000c7ffffff-nd-v1-rwa",
-    "likes": "1",
+    "likes": "2",
     "url": "https://www.youtube.com/post/Ugkxt8rKC1UMtGE3xkI0BtRicpFR0hb48FAG"
   },
   {
@@ -34,7 +34,7 @@ var POSTS = [
   },
   {
     "id": "UgkxSni-0oEU9WHqYZ4Tij3LGluJqcYqA6Eg",
-    "date": "il y a 4 jours",
+    "date": "il y a 5 jours",
     "texte": "Nouvelle mise à jour de Créquy/StMichel sousBois V3. Tout les changements sont indiqués ici: https://www.overtake.gg/downloads/cr%...\n\nvidéo avant la V3: https://www.youtube.com/watch?v=UqheJ...",
     "image": "https://i.ytimg.com/vi/UqheJ4afOV0/hqdefault.jpg",
     "likes": "1",
@@ -42,7 +42,7 @@ var POSTS = [
   },
   {
     "id": "Ugkx7aczgFm0SgCk0biFQTmokxuYbBe68WWW",
-    "date": "il y a 4 jours (modifié)",
+    "date": "il y a 5 jours (modifié)",
     "texte": "Nouvelle spéciale \"Laukaa\" sur Assetto Corsa Rally, réalisée par le moddeur Larry.\n\"Une spéciale de 18,16 km sur gravier en Finlande centrale pour Assetto Corsa Rally, construite à partir de données cartographiques ouvertes\".  Pour l'installation tout est expliqué sur la page.\n\nSpécial: https://acr.lari.dev/index.html\nVideo de Larry: https://www.youtube.com/watch?v=axSb_...\n\nJe ferai une vidéo dessus bientôt",
     "image": "",
     "likes": "3",
