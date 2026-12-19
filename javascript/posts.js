@@ -18,7 +18,7 @@ var POSTS = [
   },
   {
     "id": "Ugkx8ZHE3c0qOLipEiNlEWcsEVrDaj9ezejd",
-    "date": "il y a 5 jours (modifié)",
+    "date": "il y a 6 jours (modifié)",
     "texte": "Nouvelle mise à jour RBR DISPONIBLE !!!\n\nhttps://www.rallysimfans.hu/rbr/downl...\n\nJe ferai une vidéo dessus fin de semaine prochaine ou au début de la semaine encore après.",
     "image": "",
     "likes": "1",
@@ -26,7 +26,7 @@ var POSTS = [
   },
   {
     "id": "UgkxTNt_ykdp3OAeigtw5in80ePDIHeTEbYZ",
-    "date": "il y a 5 jours (modifié)",
+    "date": "il y a 6 jours (modifié)",
     "texte": "Nouvelle mise à jour RBR dans quelques heures (affirmé par Rally Sim Fans) !!\n\n🔹 Nouveau RSF Launcher avec téléchargement, installation et mises à jour intégrés via torrent. Plus besoin de logiciel torrent externe.\n\n🔹 Gestion des copilotes directement depuis le launcher, avec plusieurs langues, variantes et personnalisation.\n\n🔹 Pacenotes Luppis V3 intégrées et installables en quelques clics.\n\n🔹 Nouveau RBR Controls : assistant de configuration, réglage des deadzones, vibrations et nouveaux paramètres de Force Feedback.\n\n🔹 Nouveau RBRHUD avec des overlays personnalisables.\n\n🔹 Nouveaux plugins VR et Triple Screen : openRBRVR et openRBRTriples.\n\n🔹 Améliorations des voitures, notamment avec l'arrivée des skins PBR.\n\n🔹 Fin progressive des spéciales BTB : elles ne seront plus disponibles dans les nouveaux rallyes en ligne.",
     "image": "",
     "likes": "2",
@@ -74,7 +74,7 @@ var POSTS = [
   },
   {
     "id": "UgkxKXgvaiwTY8t8qBZsS7B1y_2X4X9CU5Q_",
-    "date": "il y a 7 jours (modifié)",
+    "date": "il y a 8 jours (modifié)",
     "texte": "Nouvelle spéciale Créquy / St Michel-sous-Bois dans Assetto Corsa Rally. C'est la spéciale connue de Créquy dans Assetto Corsa, convertie pour Assetto Corsa Rally avec l'accord du moddeur initial.\n\nVidéo: https://youtu.be/UqheJ4afOV0?si=_ANnu...\n\nOvertake créquy: https://www.overtake.gg/downloads/cr%...",
     "image": "",
     "likes": "4",
