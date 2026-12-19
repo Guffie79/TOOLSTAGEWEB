@@ -42,7 +42,7 @@ var POSTS = [
   },
   {
     "id": "Ugkx7aczgFm0SgCk0biFQTmokxuYbBe68WWW",
-    "date": "il y a 6 jours (modifié)",
+    "date": "il y a 7 jours (modifié)",
     "texte": "Nouvelle spéciale \"Laukaa\" sur Assetto Corsa Rally, réalisée par le moddeur Larry.\n\"Une spéciale de 18,16 km sur gravier en Finlande centrale pour Assetto Corsa Rally, construite à partir de données cartographiques ouvertes\".  Pour l'installation tout est expliqué sur la page.\n\nSpécial: https://acr.lari.dev/index.html\nVideo de Larry: https://www.youtube.com/watch?v=axSb_...\n\nJe ferai une vidéo dessus bientôt",
     "image": "",
     "likes": "3",
@@ -50,7 +50,7 @@ var POSTS = [
   },
   {
     "id": "UgkxwQBeNdgu3lo4MlrZB4B8Ppb6fnoQCTNt",
-    "date": "il y a 6 jours",
+    "date": "il y a 7 jours",
     "texte": "Nouvelle spéciale \"Frencq - Widehem\" sur Assetto Corsa Rally, réalisée par le moddeur Neyte. Pour l'installation tout est expliqué sur la page overtake.\n\nOvertake: https://www.overtake.gg/downloads/fre...\n\nJe ferai une vidéo dessus bientôt",
     "image": "",
     "likes": "3",
@@ -66,7 +66,7 @@ var POSTS = [
   },
   {
     "id": "UgkxtEYgSXQkuk6FQ3unzJtzbF1X2ERV3PHU",
-    "date": "il y a 7 jours",
+    "date": "il y a 8 jours",
     "texte": "Nouvelle spéciale \"Bernieulles - Rollez\" sur Assetto Corsa Rally, réalisée par le moddeur Neyte.  Pour l'installation tout est expliqué sur la page overtake. \n\nJ’en ferai une vidéo demain !\n\nOvertake : https://www.overtake.gg/downloads/ber...\n\nVidéo de Neyte sur la spécial: https://www.youtube.com/watch?v=5DXzf...",
     "image": "https://i.ytimg.com/vi/5DXzffeJfJI/hqdefault.jpg",
     "likes": "2",
