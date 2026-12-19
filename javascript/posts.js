@@ -34,7 +34,7 @@ var POSTS = [
   },
   {
     "id": "UgkxSni-0oEU9WHqYZ4Tij3LGluJqcYqA6Eg",
-    "date": "il y a 5 jours",
+    "date": "il y a 6 jours",
     "texte": "Nouvelle mise à jour de Créquy/StMichel sousBois V3. Tout les changements sont indiqués ici: https://www.overtake.gg/downloads/cr%...\n\nvidéo avant la V3: https://www.youtube.com/watch?v=UqheJ...",
     "image": "https://i.ytimg.com/vi/UqheJ4afOV0/hqdefault.jpg",
     "likes": "1",
@@ -58,7 +58,7 @@ var POSTS = [
   },
   {
     "id": "UgkxGueOFTg1nmr2IXfRKFP2nbfNDsAbURTy",
-    "date": "il y a 6 jours",
+    "date": "il y a 7 jours",
     "texte": "Nouvelle mise à jour RBR demain (Dimanche 12 décembre 2026): \n\n\"rbr.rallysimfans.hu Avez-vous entendu la nouvelle ? Une mise à jour majeure de RSF arrive ce dimanche ! L'installation et la mise à jour seront entièrement repensées : notre nouveau lanceur RSF gérera les téléchargements torrent, l'installation et les mises à jour automatiquement. Plus besoin de client torrent externe ni de télécharger un nouvel installateur à chaque fois. \"\n\nJe ferai une vidéo dessus!",
     "image": "https://yt3.ggpht.com/2RGIVmREH3tQYAF11HsUPb_YcFefXa9DebrUtYflt-rVqe_XK47fSdabCMylPknS5Kuh1delQqvgQw=s886-c-fcrop64=1,313e0000cec1ffff-rw-nd-v1",
     "likes": "4",
