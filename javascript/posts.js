@@ -1,6 +1,22 @@
 // Généré automatiquement par scripts/update_posts.py - ne pas modifier à la main
 var POSTS = [
   {
+    "id": "UgkxYlnLVnM4lf6Y6Uf7FgcbJNKXq0LA5M2r",
+    "date": "il y a 2 heures (modifié)",
+    "texte": "On peut créer n'importe quelle route déjà existante avec Road2Sim et les importer dans RBR ou Assetto Corsa (pas dispo pour Assetto Corsa Rally, et bientôt dispo pour BeamNG). Je l'ai testé et il est vraiment pas mal pour la retranscription de la route et de la pente. L'outil n'est pas magique non plus, il a pas mal de défauts. \n\nInfo: Les 5 premiers kilomètres sont gratuits sinon après c'est payant, le prix est selon le nombres de kilomètres de la speciale.\n\nJe ferai bientôt une nouvelle vidéo dessus si la génération de la map marche bien, mais j'ai déjà fait une spéciale dans mon village et c'était vraiment pas mal.\n\nRoad2Sim: https://road2sim.com/",
+    "image": "https://yt3.ggpht.com/9uyPD1jTZ5UuLIBBQQSl4ZLNSgeB4pairATcA3IeUOovDBFcL4l6t7dKVR6tJEBDEt2lFDl-bQ6Cp8g=s956-c-fcrop64=1,3f6d0000c092ffff-rw-nd-v1",
+    "likes": "1",
+    "url": "https://www.youtube.com/post/UgkxYlnLVnM4lf6Y6Uf7FgcbJNKXq0LA5M2r"
+  },
+  {
+    "id": "Ugkxeu4eHWstFy8E6s-quPc8nrT9LhNfmQ5T",
+    "date": "il y a 3 heures",
+    "texte": "5 Spéciales de Neyte au Rally du Touquet. \n\nCamiers - Longvilliers (12,3 km)\nFrencq - Widehem (11,0 km)\nBernieulles - Rollez (7,9 km)\nVerlincthun - Halinghen (10,5 km)\nVerchocq - Ergny (11,7 km)\n\nOvertake: https://www.overtake.gg/downloads/ral...",
+    "image": "",
+    "likes": "3",
+    "url": "https://www.youtube.com/post/Ugkxeu4eHWstFy8E6s-quPc8nrT9LhNfmQ5T"
+  },
+  {
     "id": "Ugkxt8rKC1UMtGE3xkI0BtRicpFR0hb48FAG",
     "date": "il y a 4 jours",
     "texte": "J'ai vite fait vu cet outil Redlinemod, permettant de faire des maps pour Assetto Corsa Rally (sans Blender), il y a une version gratuite mais je n'ai pas vu entièrement ce qu'elle propose :\n\nVideo du moddeur: https://youtu.be/G-ZMmfMcYuo?is=pbFk0...\n\nRedlinemod: https://redlinemod.com/#pricing",
@@ -50,7 +66,7 @@ var POSTS = [
   },
   {
     "id": "UgkxwQBeNdgu3lo4MlrZB4B8Ppb6fnoQCTNt",
-    "date": "il y a 7 jours",
+    "date": "il y a 8 jours",
     "texte": "Nouvelle spéciale \"Frencq - Widehem\" sur Assetto Corsa Rally, réalisée par le moddeur Neyte. Pour l'installation tout est expliqué sur la page overtake.\n\nOvertake: https://www.overtake.gg/downloads/fre...\n\nJe ferai une vidéo dessus bientôt",
     "image": "",
     "likes": "3",
@@ -63,21 +79,5 @@ var POSTS = [
     "image": "https://yt3.ggpht.com/2RGIVmREH3tQYAF11HsUPb_YcFefXa9DebrUtYflt-rVqe_XK47fSdabCMylPknS5Kuh1delQqvgQw=s886-c-fcrop64=1,313e0000cec1ffff-rw-nd-v1",
     "likes": "4",
     "url": "https://www.youtube.com/post/UgkxGueOFTg1nmr2IXfRKFP2nbfNDsAbURTy"
-  },
-  {
-    "id": "UgkxtEYgSXQkuk6FQ3unzJtzbF1X2ERV3PHU",
-    "date": "il y a 8 jours",
-    "texte": "Nouvelle spéciale \"Bernieulles - Rollez\" sur Assetto Corsa Rally, réalisée par le moddeur Neyte.  Pour l'installation tout est expliqué sur la page overtake. \n\nJ’en ferai une vidéo demain !\n\nOvertake : https://www.overtake.gg/downloads/ber...\n\nVidéo de Neyte sur la spécial: https://www.youtube.com/watch?v=5DXzf...",
-    "image": "https://i.ytimg.com/vi/5DXzffeJfJI/hqdefault.jpg",
-    "likes": "2",
-    "url": "https://www.youtube.com/post/UgkxtEYgSXQkuk6FQ3unzJtzbF1X2ERV3PHU"
-  },
-  {
-    "id": "UgkxKXgvaiwTY8t8qBZsS7B1y_2X4X9CU5Q_",
-    "date": "il y a 9 jours (modifié)",
-    "texte": "Nouvelle spéciale Créquy / St Michel-sous-Bois dans Assetto Corsa Rally. C'est la spéciale connue de Créquy dans Assetto Corsa, convertie pour Assetto Corsa Rally avec l'accord du moddeur initial.\n\nVidéo: https://youtu.be/UqheJ4afOV0?si=_ANnu...\n\nOvertake créquy: https://www.overtake.gg/downloads/cr%...",
-    "image": "",
-    "likes": "4",
-    "url": "https://www.youtube.com/post/UgkxKXgvaiwTY8t8qBZsS7B1y_2X4X9CU5Q_"
   }
 ];
