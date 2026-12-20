@@ -34,7 +34,7 @@ var POSTS = [
   },
   {
     "id": "UgkxSni-0oEU9WHqYZ4Tij3LGluJqcYqA6Eg",
-    "date": "il y a 6 jours",
+    "date": "il y a 7 jours",
     "texte": "Nouvelle mise à jour de Créquy/StMichel sousBois V3. Tout les changements sont indiqués ici: https://www.overtake.gg/downloads/cr%...\n\nvidéo avant la V3: https://www.youtube.com/watch?v=UqheJ...",
     "image": "https://i.ytimg.com/vi/UqheJ4afOV0/hqdefault.jpg",
     "likes": "1",
