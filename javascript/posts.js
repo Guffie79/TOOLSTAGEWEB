@@ -2,15 +2,15 @@
 var POSTS = [
   {
     "id": "UgkxYlnLVnM4lf6Y6Uf7FgcbJNKXq0LA5M2r",
-    "date": "il y a 9 heures (modifié)",
+    "date": "il y a 19 heures (modifié)",
     "texte": "On peut créer n'importe quelle route déjà existante avec Road2Sim et les importer dans RBR ou Assetto Corsa (pas dispo pour Assetto Corsa Rally, et bientôt dispo pour BeamNG). Je l'ai testé et il est vraiment pas mal pour la retranscription de la route et de la pente. L'outil n'est pas magique non plus, il a pas mal de défauts. \n\nInfo: Les 5 premiers kilomètres sont gratuits sinon après c'est payant, le prix est selon le nombres de kilomètres de la speciale.\n\nJe ferai bientôt une nouvelle vidéo dessus si la génération de la map marche bien, mais j'ai déjà fait une spéciale dans mon village et c'était vraiment pas mal.\n\nRoad2Sim: https://road2sim.com/",
     "image": "https://yt3.ggpht.com/9uyPD1jTZ5UuLIBBQQSl4ZLNSgeB4pairATcA3IeUOovDBFcL4l6t7dKVR6tJEBDEt2lFDl-bQ6Cp8g=s956-c-fcrop64=1,3f6d0000c092ffff-rw-nd-v1",
-    "likes": "1",
+    "likes": "2",
     "url": "https://www.youtube.com/post/UgkxYlnLVnM4lf6Y6Uf7FgcbJNKXq0LA5M2r"
   },
   {
     "id": "Ugkxeu4eHWstFy8E6s-quPc8nrT9LhNfmQ5T",
-    "date": "il y a 10 heures",
+    "date": "il y a 20 heures",
     "texte": "5 Spéciales de Neyte au Rally du Touquet. \n\nCamiers - Longvilliers (12,3 km)\nFrencq - Widehem (11,0 km)\nBernieulles - Rollez (7,9 km)\nVerlincthun - Halinghen (10,5 km)\nVerchocq - Ergny (11,7 km)\n\nOvertake: https://www.overtake.gg/downloads/ral...",
     "image": "",
     "likes": "5",
@@ -34,7 +34,7 @@ var POSTS = [
   },
   {
     "id": "Ugkx8ZHE3c0qOLipEiNlEWcsEVrDaj9ezejd",
-    "date": "il y a 7 jours (modifié)",
+    "date": "il y a 8 jours (modifié)",
     "texte": "Nouvelle mise à jour RBR DISPONIBLE !!!\n\nhttps://www.rallysimfans.hu/rbr/downl...\n\nJe ferai une vidéo dessus fin de semaine prochaine ou au début de la semaine encore après.",
     "image": "",
     "likes": "1",
@@ -42,7 +42,7 @@ var POSTS = [
   },
   {
     "id": "UgkxTNt_ykdp3OAeigtw5in80ePDIHeTEbYZ",
-    "date": "il y a 7 jours (modifié)",
+    "date": "il y a 8 jours (modifié)",
     "texte": "Nouvelle mise à jour RBR dans quelques heures (affirmé par Rally Sim Fans) !!\n\n🔹 Nouveau RSF Launcher avec téléchargement, installation et mises à jour intégrés via torrent. Plus besoin de logiciel torrent externe.\n\n🔹 Gestion des copilotes directement depuis le launcher, avec plusieurs langues, variantes et personnalisation.\n\n🔹 Pacenotes Luppis V3 intégrées et installables en quelques clics.\n\n🔹 Nouveau RBR Controls : assistant de configuration, réglage des deadzones, vibrations et nouveaux paramètres de Force Feedback.\n\n🔹 Nouveau RBRHUD avec des overlays personnalisables.\n\n🔹 Nouveaux plugins VR et Triple Screen : openRBRVR et openRBRTriples.\n\n🔹 Améliorations des voitures, notamment avec l'arrivée des skins PBR.\n\n🔹 Fin progressive des spéciales BTB : elles ne seront plus disponibles dans les nouveaux rallyes en ligne.",
     "image": "",
     "likes": "2",
@@ -74,7 +74,7 @@ var POSTS = [
   },
   {
     "id": "UgkxGueOFTg1nmr2IXfRKFP2nbfNDsAbURTy",
-    "date": "il y a 8 jours",
+    "date": "il y a 9 jours",
     "texte": "Nouvelle mise à jour RBR demain (Dimanche 12 décembre 2026): \n\n\"rbr.rallysimfans.hu Avez-vous entendu la nouvelle ? Une mise à jour majeure de RSF arrive ce dimanche ! L'installation et la mise à jour seront entièrement repensées : notre nouveau lanceur RSF gérera les téléchargements torrent, l'installation et les mises à jour automatiquement. Plus besoin de client torrent externe ni de télécharger un nouvel installateur à chaque fois. \"\n\nJe ferai une vidéo dessus!",
     "image": "https://yt3.ggpht.com/2RGIVmREH3tQYAF11HsUPb_YcFefXa9DebrUtYflt-rVqe_XK47fSdabCMylPknS5Kuh1delQqvgQw=s886-c-fcrop64=1,313e0000cec1ffff-rw-nd-v1",
     "likes": "4",
