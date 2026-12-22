@@ -1,19 +1,27 @@
 // Généré automatiquement par scripts/update_posts.py - ne pas modifier à la main
 var POSTS = [
   {
+    "id": "UgkxS8wzRphqj1Mpfkk_OnUmoWgx3d8dPkOX",
+    "date": "il y a 3 heures",
+    "texte": "Nouvelle spéciale RBR - Créquy-Saint Michel sous bois , fait par le moddeur @MonkeyZyTrackMaking \n\nhttps://youtu.be/p_Ke64MQX2k?is=V60-3...",
+    "image": "https://i.ytimg.com/vi/p_Ke64MQX2k/hqdefault.jpg",
+    "likes": "2",
+    "url": "https://www.youtube.com/post/UgkxS8wzRphqj1Mpfkk_OnUmoWgx3d8dPkOX"
+  },
+  {
     "id": "UgkxWn_-HFXvFt7BGWs9nJEgzz_dLlFD0oN3",
-    "date": "il y a 6 heures",
-    "texte": "Nouvelle spéciale pour Assetto Corsa Rally Rally  \"Coeur de France - Shakedown Villiers-sur-Loir 2026\" fait par Absynth\n\nSpéciale: https://www.overtake.gg/downloads/ral...",
+    "date": "il y a 14 heures (modifié)",
+    "texte": "Nouvelle spéciale pour Assetto Corsa Rally Rally  \"Coeur de France - Shakedown Villiers-sur-Loir 2026\" fait par Absynth\n\nVidéo: https://youtu.be/7wGySkWsPf0?is=vOVVl...\n\nSpéciale: https://www.overtake.gg/downloads/ral...",
     "image": "",
-    "likes": "1",
+    "likes": "2",
     "url": "https://www.youtube.com/post/UgkxWn_-HFXvFt7BGWs9nJEgzz_dLlFD0oN3"
   },
   {
     "id": "Ugkx4AVUvXTtuYaQmcnajRx5Xvk3mVK5mdd2",
-    "date": "il y a 13 heures",
+    "date": "il y a 21 heures",
     "texte": "ACR MANAGER pour les Mods dans Assetto Corsa Rally: vidéo tuto de ‪@LockamTV‬ \n\nhttps://youtu.be/8z_r3b-a9wY?si=zWh3U...",
     "image": "https://i.ytimg.com/vi/8z_r3b-a9wY/hqdefault.jpg",
-    "likes": "1",
+    "likes": "2",
     "url": "https://www.youtube.com/post/Ugkx4AVUvXTtuYaQmcnajRx5Xvk3mVK5mdd2"
   },
   {
@@ -21,7 +29,7 @@ var POSTS = [
     "date": "il y a 1 jour (modifié)",
     "texte": "On peut créer n'importe quelle route déjà existante avec Road2Sim et les importer dans RBR ou Assetto Corsa (pas dispo pour Assetto Corsa Rally, et bientôt dispo pour BeamNG). Je l'ai testé et il est vraiment pas mal pour la retranscription de la route et de la pente. L'outil n'est pas magique non plus, il a pas mal de défauts. \n\nInfo: Les 5 premiers kilomètres sont gratuits sinon après c'est payant, le prix est selon le nombres de kilomètres de la speciale.\n\nJe ferai bientôt une nouvelle vidéo dessus si la génération de la map marche bien, mais j'ai déjà fait une spéciale dans mon village et c'était vraiment pas mal.\n\nRoad2Sim: https://road2sim.com/",
     "image": "https://yt3.ggpht.com/9uyPD1jTZ5UuLIBBQQSl4ZLNSgeB4pairATcA3IeUOovDBFcL4l6t7dKVR6tJEBDEt2lFDl-bQ6Cp8g=s956-c-fcrop64=1,3f6d0000c092ffff-rw-nd-v1",
-    "likes": "2",
+    "likes": "3",
     "url": "https://www.youtube.com/post/UgkxYlnLVnM4lf6Y6Uf7FgcbJNKXq0LA5M2r"
   },
   {
@@ -29,7 +37,7 @@ var POSTS = [
     "date": "il y a 1 jour",
     "texte": "5 Spéciales de Neyte au Rally du Touquet. \n\nCamiers - Longvilliers (12,3 km)\nFrencq - Widehem (11,0 km)\nBernieulles - Rollez (7,9 km)\nVerlincthun - Halinghen (10,5 km)\nVerchocq - Ergny (11,7 km)\n\nOvertake: https://www.overtake.gg/downloads/ral...",
     "image": "",
-    "likes": "5",
+    "likes": "6",
     "url": "https://www.youtube.com/post/Ugkxeu4eHWstFy8E6s-quPc8nrT9LhNfmQ5T"
   },
   {
@@ -58,7 +66,7 @@ var POSTS = [
   },
   {
     "id": "UgkxTNt_ykdp3OAeigtw5in80ePDIHeTEbYZ",
-    "date": "il y a 8 jours (modifié)",
+    "date": "il y a 9 jours (modifié)",
     "texte": "Nouvelle mise à jour RBR dans quelques heures (affirmé par Rally Sim Fans) !!\n\n🔹 Nouveau RSF Launcher avec téléchargement, installation et mises à jour intégrés via torrent. Plus besoin de logiciel torrent externe.\n\n🔹 Gestion des copilotes directement depuis le launcher, avec plusieurs langues, variantes et personnalisation.\n\n🔹 Pacenotes Luppis V3 intégrées et installables en quelques clics.\n\n🔹 Nouveau RBR Controls : assistant de configuration, réglage des deadzones, vibrations et nouveaux paramètres de Force Feedback.\n\n🔹 Nouveau RBRHUD avec des overlays personnalisables.\n\n🔹 Nouveaux plugins VR et Triple Screen : openRBRVR et openRBRTriples.\n\n🔹 Améliorations des voitures, notamment avec l'arrivée des skins PBR.\n\n🔹 Fin progressive des spéciales BTB : elles ne seront plus disponibles dans les nouveaux rallyes en ligne.",
     "image": "",
     "likes": "2",
@@ -71,13 +79,5 @@ var POSTS = [
     "image": "https://i.ytimg.com/vi/UqheJ4afOV0/hqdefault.jpg",
     "likes": "1",
     "url": "https://www.youtube.com/post/UgkxSni-0oEU9WHqYZ4Tij3LGluJqcYqA6Eg"
-  },
-  {
-    "id": "Ugkx7aczgFm0SgCk0biFQTmokxuYbBe68WWW",
-    "date": "il y a 9 jours (modifié)",
-    "texte": "Nouvelle spéciale \"Laukaa\" sur Assetto Corsa Rally, réalisée par le moddeur Larry.\n\"Une spéciale de 18,16 km sur gravier en Finlande centrale pour Assetto Corsa Rally, construite à partir de données cartographiques ouvertes\".  Pour l'installation tout est expliqué sur la page.\n\nSpécial: https://acr.lari.dev/index.html\nVideo de Larry: https://www.youtube.com/watch?v=axSb_...\n\nJe ferai une vidéo dessus bientôt",
-    "image": "",
-    "likes": "3",
-    "url": "https://www.youtube.com/post/Ugkx7aczgFm0SgCk0biFQTmokxuYbBe68WWW"
   }
 ];
