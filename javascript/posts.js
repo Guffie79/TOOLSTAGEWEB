@@ -1,8 +1,16 @@
 // Généré automatiquement par scripts/update_posts.py - ne pas modifier à la main
 var POSTS = [
   {
+    "id": "UgkxWn_-HFXvFt7BGWs9nJEgzz_dLlFD0oN3",
+    "date": "il y a 6 heures",
+    "texte": "Nouvelle spéciale pour Assetto Corsa Rally Rally  \"Coeur de France - Shakedown Villiers-sur-Loir 2026\" fait par Absynth\n\nSpéciale: https://www.overtake.gg/downloads/ral...",
+    "image": "",
+    "likes": "1",
+    "url": "https://www.youtube.com/post/UgkxWn_-HFXvFt7BGWs9nJEgzz_dLlFD0oN3"
+  },
+  {
     "id": "Ugkx4AVUvXTtuYaQmcnajRx5Xvk3mVK5mdd2",
-    "date": "il y a 5 heures",
+    "date": "il y a 13 heures",
     "texte": "ACR MANAGER pour les Mods dans Assetto Corsa Rally: vidéo tuto de ‪@LockamTV‬ \n\nhttps://youtu.be/8z_r3b-a9wY?si=zWh3U...",
     "image": "https://i.ytimg.com/vi/8z_r3b-a9wY/hqdefault.jpg",
     "likes": "1",
@@ -58,7 +66,7 @@ var POSTS = [
   },
   {
     "id": "UgkxSni-0oEU9WHqYZ4Tij3LGluJqcYqA6Eg",
-    "date": "il y a 8 jours",
+    "date": "il y a 9 jours",
     "texte": "Nouvelle mise à jour de Créquy/StMichel sousBois V3. Tout les changements sont indiqués ici: https://www.overtake.gg/downloads/cr%...\n\nvidéo avant la V3: https://www.youtube.com/watch?v=UqheJ...",
     "image": "https://i.ytimg.com/vi/UqheJ4afOV0/hqdefault.jpg",
     "likes": "1",
@@ -66,18 +74,10 @@ var POSTS = [
   },
   {
     "id": "Ugkx7aczgFm0SgCk0biFQTmokxuYbBe68WWW",
-    "date": "il y a 8 jours (modifié)",
+    "date": "il y a 9 jours (modifié)",
     "texte": "Nouvelle spéciale \"Laukaa\" sur Assetto Corsa Rally, réalisée par le moddeur Larry.\n\"Une spéciale de 18,16 km sur gravier en Finlande centrale pour Assetto Corsa Rally, construite à partir de données cartographiques ouvertes\".  Pour l'installation tout est expliqué sur la page.\n\nSpécial: https://acr.lari.dev/index.html\nVideo de Larry: https://www.youtube.com/watch?v=axSb_...\n\nJe ferai une vidéo dessus bientôt",
     "image": "",
     "likes": "3",
     "url": "https://www.youtube.com/post/Ugkx7aczgFm0SgCk0biFQTmokxuYbBe68WWW"
-  },
-  {
-    "id": "UgkxwQBeNdgu3lo4MlrZB4B8Ppb6fnoQCTNt",
-    "date": "il y a 9 jours",
-    "texte": "Nouvelle spéciale \"Frencq - Widehem\" sur Assetto Corsa Rally, réalisée par le moddeur Neyte. Pour l'installation tout est expliqué sur la page overtake.\n\nOvertake: https://www.overtake.gg/downloads/fre...\n\nJe ferai une vidéo dessus bientôt",
-    "image": "",
-    "likes": "3",
-    "url": "https://www.youtube.com/post/UgkxwQBeNdgu3lo4MlrZB4B8Ppb6fnoQCTNt"
   }
 ];
