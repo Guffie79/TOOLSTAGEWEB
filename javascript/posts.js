@@ -1,8 +1,16 @@
 // Généré automatiquement par scripts/update_posts.py - ne pas modifier à la main
 var POSTS = [
   {
+    "id": "Ugkx6rF1nUQcPrO7gp9Ng2QBOsD6An8uGXeO",
+    "date": "il y a 8 heures",
+    "texte": "Nouvelle spéciale pour ACR \"Plaine des Vosges\" en France, elle fait 10.4 km.\n\nOvertake: https://www.overtake.gg/downloads/sta...",
+    "image": "",
+    "likes": "3",
+    "url": "https://www.youtube.com/post/Ugkx6rF1nUQcPrO7gp9Ng2QBOsD6An8uGXeO"
+  },
+  {
     "id": "UgkxS8wzRphqj1Mpfkk_OnUmoWgx3d8dPkOX",
-    "date": "il y a 23 heures",
+    "date": "il y a 1 jour",
     "texte": "Nouvelle spéciale RBR - Créquy-Saint Michel sous bois , fait par le moddeur @MonkeyZyTrackMaking \n\nhttps://youtu.be/p_Ke64MQX2k?is=V60-3...",
     "image": "https://i.ytimg.com/vi/p_Ke64MQX2k/hqdefault.jpg",
     "likes": "2",
@@ -18,7 +26,7 @@ var POSTS = [
   },
   {
     "id": "Ugkx4AVUvXTtuYaQmcnajRx5Xvk3mVK5mdd2",
-    "date": "il y a 1 jour",
+    "date": "il y a 2 jours",
     "texte": "ACR MANAGER pour les Mods dans Assetto Corsa Rally: vidéo tuto de ‪@LockamTV‬ \n\nhttps://youtu.be/8z_r3b-a9wY?si=zWh3U...",
     "image": "https://i.ytimg.com/vi/8z_r3b-a9wY/hqdefault.jpg",
     "likes": "3",
@@ -34,7 +42,7 @@ var POSTS = [
   },
   {
     "id": "Ugkxeu4eHWstFy8E6s-quPc8nrT9LhNfmQ5T",
-    "date": "il y a 2 jours",
+    "date": "il y a 3 jours",
     "texte": "5 Spéciales de Neyte au Rally du Touquet. \n\nCamiers - Longvilliers (12,3 km)\nFrencq - Widehem (11,0 km)\nBernieulles - Rollez (7,9 km)\nVerlincthun - Halinghen (10,5 km)\nVerchocq - Ergny (11,7 km)\n\nOvertake: https://www.overtake.gg/downloads/ral...",
     "image": "",
     "likes": "7",
@@ -42,7 +50,7 @@ var POSTS = [
   },
   {
     "id": "Ugkxt8rKC1UMtGE3xkI0BtRicpFR0hb48FAG",
-    "date": "il y a 6 jours",
+    "date": "il y a 7 jours",
     "texte": "J'ai vite fait vu cet outil Redlinemod, permettant de faire des maps pour Assetto Corsa Rally (sans Blender), il y a une version gratuite mais je n'ai pas vu entièrement ce qu'elle propose :\n\nVideo du moddeur: https://youtu.be/G-ZMmfMcYuo?is=pbFk0...\n\nRedlinemod: https://redlinemod.com/#pricing",
     "image": "https://yt3.ggpht.com/i3ATXJk5QkQnlV1m8Ryeg1X8CSiLTFeR4FFKnwSWibBAeYwclvoiANyvL455zdEnvli-03NwTAG197s=s900-c-fcrop64=1,38000000c7ffffff-nd-v1-rwa",
     "likes": "3",
@@ -50,7 +58,7 @@ var POSTS = [
   },
   {
     "id": "UgkxEHCBxZ0V0FQgZaleDDiXL3sDyKDSH5_H",
-    "date": "il y a 7 jours (modifié)",
+    "date": "il y a 8 jours (modifié)",
     "texte": "Cinq nouvelles spéciales gratuite avec Worldlaps dans Assetto Corsa Rally et 32 dans Assetto Corsa.\n\nWorldlaps: https://worldlaps.com/fr/assetto-cors...\n\nJe ferai une vidéo dessus la semaine pro.",
     "image": "https://yt3.ggpht.com/UaK9xUqmC5Oxp7idI6vkFjKf8bs9VxV4QvoRupd1J9xCiyzISzXozSMzHXqDhZvMixY3aLikXwJ_zQ=s720-c-fcrop64=1,38000000c7ffffff-rw-nd-v1",
     "likes": "5",
@@ -58,7 +66,7 @@ var POSTS = [
   },
   {
     "id": "Ugkx8ZHE3c0qOLipEiNlEWcsEVrDaj9ezejd",
-    "date": "il y a 9 jours (modifié)",
+    "date": "il y a 10 jours (modifié)",
     "texte": "Nouvelle mise à jour RBR DISPONIBLE !!!\n\nhttps://www.rallysimfans.hu/rbr/downl...\n\nJe ferai une vidéo dessus fin de semaine prochaine ou au début de la semaine encore après.",
     "image": "",
     "likes": "1",
@@ -66,18 +74,10 @@ var POSTS = [
   },
   {
     "id": "UgkxTNt_ykdp3OAeigtw5in80ePDIHeTEbYZ",
-    "date": "il y a 9 jours (modifié)",
+    "date": "il y a 10 jours (modifié)",
     "texte": "Nouvelle mise à jour RBR dans quelques heures (affirmé par Rally Sim Fans) !!\n\n🔹 Nouveau RSF Launcher avec téléchargement, installation et mises à jour intégrés via torrent. Plus besoin de logiciel torrent externe.\n\n🔹 Gestion des copilotes directement depuis le launcher, avec plusieurs langues, variantes et personnalisation.\n\n🔹 Pacenotes Luppis V3 intégrées et installables en quelques clics.\n\n🔹 Nouveau RBR Controls : assistant de configuration, réglage des deadzones, vibrations et nouveaux paramètres de Force Feedback.\n\n🔹 Nouveau RBRHUD avec des overlays personnalisables.\n\n🔹 Nouveaux plugins VR et Triple Screen : openRBRVR et openRBRTriples.\n\n🔹 Améliorations des voitures, notamment avec l'arrivée des skins PBR.\n\n🔹 Fin progressive des spéciales BTB : elles ne seront plus disponibles dans les nouveaux rallyes en ligne.",
     "image": "",
     "likes": "2",
     "url": "https://www.youtube.com/post/UgkxTNt_ykdp3OAeigtw5in80ePDIHeTEbYZ"
-  },
-  {
-    "id": "UgkxSni-0oEU9WHqYZ4Tij3LGluJqcYqA6Eg",
-    "date": "il y a 10 jours",
-    "texte": "Nouvelle mise à jour de Créquy/StMichel sousBois V3. Tout les changements sont indiqués ici: https://www.overtake.gg/downloads/cr%...\n\nvidéo avant la V3: https://www.youtube.com/watch?v=UqheJ...",
-    "image": "https://i.ytimg.com/vi/UqheJ4afOV0/hqdefault.jpg",
-    "likes": "1",
-    "url": "https://www.youtube.com/post/UgkxSni-0oEU9WHqYZ4Tij3LGluJqcYqA6Eg"
   }
 ];
