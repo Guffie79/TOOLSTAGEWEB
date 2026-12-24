@@ -2,7 +2,7 @@
 var POSTS = [
   {
     "id": "Ugkx6rF1nUQcPrO7gp9Ng2QBOsD6An8uGXeO",
-    "date": "il y a 8 heures",
+    "date": "il y a 15 heures",
     "texte": "Nouvelle spéciale pour ACR \"Plaine des Vosges\" en France, elle fait 10.4 km.\n\nOvertake: https://www.overtake.gg/downloads/sta...",
     "image": "",
     "likes": "3",
@@ -18,7 +18,7 @@ var POSTS = [
   },
   {
     "id": "UgkxWn_-HFXvFt7BGWs9nJEgzz_dLlFD0oN3",
-    "date": "il y a 1 jour (modifié)",
+    "date": "il y a 2 jours (modifié)",
     "texte": "Nouvelle spéciale pour Assetto Corsa Rally Rally  \"Coeur de France - Shakedown Villiers-sur-Loir 2026\" fait par Absynth\n\nVidéo: https://youtu.be/7wGySkWsPf0?is=vOVVl...\n\nSpéciale: https://www.overtake.gg/downloads/ral...",
     "image": "",
     "likes": "2",
@@ -34,7 +34,7 @@ var POSTS = [
   },
   {
     "id": "UgkxYlnLVnM4lf6Y6Uf7FgcbJNKXq0LA5M2r",
-    "date": "il y a 2 jours (modifié)",
+    "date": "il y a 3 jours (modifié)",
     "texte": "On peut créer n'importe quelle route déjà existante avec Road2Sim et les importer dans RBR ou Assetto Corsa (pas dispo pour Assetto Corsa Rally, et bientôt dispo pour BeamNG). Je l'ai testé et il est vraiment pas mal pour la retranscription de la route et de la pente. L'outil n'est pas magique non plus, il a pas mal de défauts. \n\nInfo: Les 5 premiers kilomètres sont gratuits sinon après c'est payant, le prix est selon le nombres de kilomètres de la speciale.\n\nJe ferai bientôt une nouvelle vidéo dessus si la génération de la map marche bien, mais j'ai déjà fait une spéciale dans mon village et c'était vraiment pas mal.\n\nRoad2Sim: https://road2sim.com/",
     "image": "https://yt3.ggpht.com/9uyPD1jTZ5UuLIBBQQSl4ZLNSgeB4pairATcA3IeUOovDBFcL4l6t7dKVR6tJEBDEt2lFDl-bQ6Cp8g=s956-c-fcrop64=1,3f6d0000c092ffff-rw-nd-v1",
     "likes": "3",
