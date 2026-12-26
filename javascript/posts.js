@@ -1,8 +1,16 @@
 // Généré automatiquement par scripts/update_posts.py - ne pas modifier à la main
 var POSTS = [
   {
+    "id": "UgkxdNNLj0tu1n54Ju4uob-sKGYH_jUF8CLc",
+    "date": "il y a 3 heures",
+    "texte": "Nouvelle Spéciale dans Assetto Corsa Rally : Rallye des Ardennes : Foy 2026 Shakedown fait par Titof555\n\nPatreon Titof555 (Spéciale): https://www.patreon.com/titof555/post...\n\nhttps://youtu.be/vvlKYusDOMo?is=7N77w...",
+    "image": "https://i.ytimg.com/vi/vvlKYusDOMo/hqdefault.jpg",
+    "likes": "1",
+    "url": "https://www.youtube.com/post/UgkxdNNLj0tu1n54Ju4uob-sKGYH_jUF8CLc"
+  },
+  {
     "id": "UgkxGE883uA_1ySLs4WISN_amagH7-Nxnu0k",
-    "date": "il y a 6 heures",
+    "date": "il y a 13 heures",
     "texte": "Nouvelle spéciale Assetto Corsa Rally: Giraglia 2006 - Macinaggio - Centuri en Corse fait par vbrdjgreg.\n\nOvertake: https://www.overtake.gg/downloads/gir...",
     "image": "https://yt3.ggpht.com/Q53b9tDZEl-rCo3hNOWSY1u-EHpBM509KZCFAJXGqxKeAxE6mIMMTL_ajod8qGAbm4Jqa2FXtSI-=s512-c-fcrop64=1,00000000ffffffff-nd-v1-rwa",
     "likes": "3",
@@ -71,13 +79,5 @@ var POSTS = [
     "image": "https://i.ytimg.com/vi/iSc6WYGXrIA/hqdefault.jpg",
     "likes": "1",
     "url": "https://www.youtube.com/post/Ugkxoz5KiQHI-LfgJ7jpH2oUPB8s7IHi2QZC"
-  },
-  {
-    "id": "Ugkx6rF1nUQcPrO7gp9Ng2QBOsD6An8uGXeO",
-    "date": "il y a 2 jours",
-    "texte": "Nouvelle spéciale pour ACR \"Plaine des Vosges\" en France, elle fait 10.4 km.\n\nOvertake: https://www.overtake.gg/downloads/sta...",
-    "image": "",
-    "likes": "3",
-    "url": "https://www.youtube.com/post/Ugkx6rF1nUQcPrO7gp9Ng2QBOsD6An8uGXeO"
   }
 ];
