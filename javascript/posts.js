@@ -1,8 +1,16 @@
 // Généré automatiquement par scripts/update_posts.py - ne pas modifier à la main
 var POSTS = [
   {
+    "id": "UgkxUkQ5VeqNsq5S4V3kwJ7LJ99E8lw7GqLP",
+    "date": "il y a 9 heures",
+    "texte": "Nouvelle spéciale Assetto Corsa Rally : Rallye Conflent Fenouillèdes 2026- Pézilla de Conflent – Vinça (19,39 km)  faite par Enzocatalan66.\n\nOvertake: https://www.overtake.gg/downloads/ral...\n\nhttps://m.youtube.com/watch?v=R3px3j_...",
+    "image": "https://i.ytimg.com/vi/R3px3j_LZpE/hqdefault.jpg",
+    "likes": "",
+    "url": "https://www.youtube.com/post/UgkxUkQ5VeqNsq5S4V3kwJ7LJ99E8lw7GqLP"
+  },
+  {
     "id": "UgkxUA84yCzNrLa0iGwvm0GiScEt_YSFNfR-",
-    "date": "il y a 11 heures",
+    "date": "il y a 22 heures",
     "texte": "4 Nouvelles régions dans assetto corsa rally avec les mods de Leptit2sevrien.\n\nOVERTAKE:\n\nRallye National du Vignoble Sèvre et Maine 2012:\nhttps://www.overtake.gg/downloads/ral...\n\nRallye Régional du Val de Sèvre 2026: \nhttps://www.overtake.gg/downloads/ral...\n\nRallye National Nord Deux Sèvres 2010:\nhttps://www.overtake.gg/downloads/ral...\n\nRallye du Thouaret:\nhttps://www.overtake.gg/downloads/ral...",
     "image": "https://yt3.ggpht.com/zYakATvryuXkmAzTvLCM1OP3Ir2RtYcGsjeInU172AwO3MCNkcMUOu-vdkWW5d4LrYZRnQRFbIaQTg=s96-c-fcrop64=1,00000000ffffffff-nd-v1-rwa",
     "likes": "1",
@@ -71,13 +79,5 @@ var POSTS = [
     "image": "https://i.ytimg.com/vi/bqCAM9u-AZw/hqdefault.jpg",
     "likes": "1",
     "url": "https://www.youtube.com/post/Ugkx0g8mx3ZcHvv4VqHxetWk7d4XnHRUC0Hl"
-  },
-  {
-    "id": "UgkxkId3MZRRZU_PliAw3ZxV4btKzsELZok6",
-    "date": "il y a 3 jours",
-    "texte": "2 nouvelle Spéciales dans Assetto Corsa Rally: Rallye Ardèche Les Crozes (v0.1), fait par le moddeur AcoeurTV\n\nOvertake: https://www.overtake.gg/downloads/ral...",
-    "image": "https://yt3.ggpht.com/xyNeVSKbAlfa7epitjpKHe80sMnG2p2a9YWGZ5DHmQY4GXR6Gufum4euc2OXojdgIW3l6rDUAJEaqg=s291-c-fcrop64=1,00000000ffffffff-nd-v1-rwa",
-    "likes": "4",
-    "url": "https://www.youtube.com/post/UgkxkId3MZRRZU_PliAw3ZxV4btKzsELZok6"
   }
 ];
